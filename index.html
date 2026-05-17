@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forza Horizon 6 - Japan Awaits | Discover the Ultimate Horizon Festival</title>
+  <meta name="description" content="Forza Horizon 6 is coming to Xbox Series X|S and PC on May 19, 2026. Discover breathtaking Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival. Pre-order now for early access.">
+  <meta name="keywords" content="Forza Horizon 6, Forza Horizon, Japan racing game, Xbox Series X, PC gaming, open world racing, car game 2026, Horizon Festival, Tokyo racing, JDM cars, Playground Games">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Forza Horizon 6 Community">
+  <link rel="canonical" href="https://forzahorizon6.example.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Forza Horizon 6 - Japan Awaits | Discover the Ultimate Horizon Festival">
+  <meta property="og:description" content="Forza Horizon 6 is coming to Xbox Series X|S and PC on May 19, 2026. Discover breathtaking Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://forzahorizon6.example.com/">
+  <meta property="og:image" content="https://forzahorizon6.example.com/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Forza Horizon 6 - Japan Awaits | Discover the Ultimate Horizon Festival">
+  <meta name="twitter:description" content="Forza Horizon 6 is coming to Xbox Series X|S and PC on May 19, 2026. Discover breathtaking Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <style>
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg: #050505;
+      --bg-secondary: #0a0a0a;
+      --bg-card: #111111;
+      --surface: #1a1a1a;
+      --border: #222;
+      --text: #f0f0f0;
+      --text-secondary: #a1a1aa;
+      --text-tertiary: #6b6b80;
+      --pink: #ff2d78;
+      --orange: #ff6b35;
+      --gold: #ffcc00;
+      --purple: #7c3aed;
+      --gradient-main: linear-gradient(135deg, #ff2d78, #ff6b35, #ffcc00);
+      --gradient-accent: linear-gradient(135deg, #ff2d78, #7c3aed);
+      --max-width: 1100px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Navigation */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(5, 5, 5, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo svg {
+      height: 36px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 24px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(ellipse at 30% 50%, rgba(255, 45, 120, 0.08) 0%, transparent 50%),
+                  radial-gradient(ellipse at 70% 50%, rgba(124, 58, 237, 0.08) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border: 1px solid rgba(255, 45, 120, 0.3);
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--pink);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      background: rgba(255, 45, 120, 0.06);
+    }
+
+    .hero-badge .dot {
+      width: 6px;
+      height: 6px;
+      background: var(--pink);
+      border-radius: 50%;
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .hero-title {
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .hero-title .gradient-text {
+      background: var(--gradient-main);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-weight: 300;
+      color: var(--text-secondary);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero-desc {
+      max-width: 640px;
+      font-size: 1.05rem;
+      color: var(--text-tertiary);
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.25s;
+      cursor: pointer;
+      border: none;
+      letter-spacing: 0.5px;
+    }
+
+    .btn-primary {
+      background: var(--gradient-main);
+      color: #000;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(255, 45, 120, 0.3);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--text-secondary);
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 48px;
+      margin-top: 60px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .hero-stat {
+      text-align: center;
+    }
+
+    .hero-stat-value {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      color: var(--text-tertiary);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 4px;
+    }
+
+    .hero-stat-value.pink { color: var(--pink); }
+    .hero-stat-value.orange { color: var(--orange); }
+    .hero-stat-value.gold { color: var(--gold); }
+    .hero-stat-value.purple { color: var(--purple); }
+
+    /* Sections */
+    section {
+      padding: 100px 24px;
+    }
+
+    .section-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--pink);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      letter-spacing: -0.01em;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 700px;
+      line-height: 1.7;
+      margin-bottom: 48px;
+    }
+
+    /* Grid Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .feature-card:hover {
+      border-color: rgba(255, 45, 120, 0.3);
+      transform: translateY(-2px);
+    }
+
+    .feature-card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .feature-card-icon.pink-bg { background: rgba(255, 45, 120, 0.12); color: var(--pink); }
+    .feature-card-icon.orange-bg { background: rgba(255, 107, 53, 0.12); color: var(--orange); }
+    .feature-card-icon.gold-bg { background: rgba(255, 204, 0, 0.12); color: var(--gold); }
+    .feature-card-icon.purple-bg { background: rgba(124, 58, 237, 0.12); color: var(--purple); }
+
+    .feature-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .feature-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Wide content sections */
+    .content-block {
+      margin-bottom: 64px;
+    }
+
+    .content-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .content-block h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .content-block p {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      max-width: 780px;
+    }
+
+    /* Video Grid */
+    .video-placeholder {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 48px;
+      text-align: center;
+    }
+
+    .video-placeholder .play-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin: 0 auto 16px;
+    }
+
+    .video-placeholder p {
+      color: var(--text-tertiary);
+      font-size: 14px;
+    }
+
+    /* FAQ */
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+
+    .faq-item:first-child {
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-question {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+      cursor: default;
+    }
+
+    .faq-answer {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Teams */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .team-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+
+    .team-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .team-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+      margin-bottom: 16px;
+    }
+
+    .team-link {
+      color: var(--pink);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .team-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 48px 24px 32px;
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .footer-links a {
+      color: var(--text-tertiary);
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-secondary);
+    }
+
+    .footer-copy {
+      color: var(--text-tertiary);
+      font-size: 12px;
+    }
+
+    /* Scroll indicator */
+    .scroll-indicator {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-tertiary);
+      font-size: 11px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: linear-gradient(to bottom, var(--text-tertiary), transparent);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+
+      .hero-stats { gap: 24px; }
+      .hero-stat-value { font-size: 1.4rem; }
+
+      .grid-2, .grid-3, .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section { padding: 60px 20px; }
+
+      .footer-inner { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="logo" aria-label="Forza Horizon 6">
+        <svg viewBox="0 0 200 48" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="nav-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#ff2d78"/>
+              <stop offset="50%" stopColor="#ff6b35"/>
+              <stop offset="100%" stopColor="#ffcc00"/>
+            </linearGradient>
+            <linearGradient id="nav-sun" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#ff2d78"/>
+              <stop offset="100%" stopColor="#7c3aed"/>
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="22" r="12" fill="none" stroke="url(#nav-sun)" strokeWidth="1.5"/>
+          <circle cx="24" cy="22" r="7" fill="none" stroke="url(#nav-sun)" strokeWidth="1.2"/>
+          <circle cx="24" cy="22" r="3" fill="#ff2d78"/>
+          <line x1="8" y1="34" x2="40" y2="34" stroke="#ff6b35" strokeWidth="1.2"/>
+          <text x="50" y="20" fill="#ffffff" fontFamily="'Segoe UI',Arial,sans-serif" fontWeight="800" fontSize="14" letterSpacing="3">FORZA</text>
+          <text x="50" y="32" fill="#ffffff" fontFamily="'Segoe UI',Arial,sans-serif" fontWeight="300" fontSize="9" letterSpacing="4">HORIZON</text>
+          <text x="50" y="43" fill="url(#nav-logo-grad)" fontFamily="'Segoe UI',Arial,sans-serif" fontWeight="900" fontSize="12" letterSpacing="2">6</text>
+        </svg>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#teams">Teams</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero" id="hero">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Coming May 19, 2026
+    </div>
+    <p class="hero-subtitle">Japan Awaits</p>
+    <h1 class="hero-title">
+      Forza <span class="gradient-text">Horizon 6</span>
+    </h1>
+    <p class="hero-desc">
+      Discover breathtaking Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival. The biggest open world driving adventure yet.
+    </p>
+    <div class="hero-actions">
+      <a href="https://mirofish.my/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+        Pre-Order Now
+      </a>
+      <a href="#features" class="btn btn-secondary">
+        Explore Features
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-value pink">550+</div>
+        <div class="hero-stat-label">Real-World Cars</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value orange">Japan</div>
+        <div class="hero-stat-label">Open World Setting</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value gold">May 19</div>
+        <div class="hero-stat-label">Release Date 2026</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-value purple">Xbox &amp; PC</div>
+        <div class="hero-stat-label">Available Platforms</div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      Scroll
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="section-inner">
+      <p class="section-label">Welcome to the Horizon Festival</p>
+      <h2 class="section-title">The Ultimate Open World Racing Experience</h2>
+      <p class="section-desc">
+        Forza Horizon 6 takes you to Japan, a place where the stunning contrasts of rural and urban come together. From the neon-lit streets of Tokyo City to serene mountain passes, every corner of the map delivers spectacular driving experiences.
+      </p>
+
+      <div class="content-block">
+        <h3>Experience Tokyo City</h3>
+        <p>
+          Welcome to Japan, where the stunning contrasts of rural and urban come together as you uncover the secrets hidden within Horizon's most dense map yet, full of verticality, diverse biomes and spectacular driving experiences. Cruise the suburbs and iconic downtown streets or challenge yourself in the docks and industrial districts of Tokyo City, the largest ever urban area in a Forza Horizon game, and the home for car enthusiasts.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h3>Feel Immersed in Japanese Car Culture</h3>
+        <p>
+          Drive over 550 real-world cars, including some much loved and fan favorite JDM classics, featuring cutting-edge engine audio and updated steering animations with up to 540 degrees of wheel rotation. As you explore Japan, collect special Forza Edition cars fitted with extreme modifications and find rare Aftermarket Cars to test drive and buy. Your path to making a name for yourself will see you meet the Legends of the Horizon Festival, participate in Touge Battles, and experience authentic stories rooted in Japan's legendary car culture.
+        </p>
+      </div>
+
+      <div class="content-block">
+        <h3>Your Journey to Become a Legend</h3>
+        <p>
+          In Forza Horizon 6, you will explore a vast campaign of discovery and Festival racing, playable solo and in co-op with your friends. You'll start as a tourist and must prove you've got what it takes to join the Horizon Festival as a rookie driver, all while you Discover Japan and complete your Collection Journal. Qualify for the Festival in the Horizon Invitational, then rise through the ranks in progressively faster cars and earn new Wristbands to become a Horizon Legend. Your newfound status will grant you access to Legend Island, an exclusive space reserved for the greatest drivers.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background: var(--bg-secondary);">
+    <div class="section-inner">
+      <p class="section-label">More Features</p>
+      <h2 class="section-title">Everything New in Forza Horizon 6</h2>
+      <p class="section-desc">
+        From the stunning 2025 GR GT cover car to the most immersive audio experience yet, Forza Horizon 6 is packed with new features that push the franchise forward.
+      </p>
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <div class="feature-card-icon orange-bg">GR</div>
+          <h3>Introducing the 2025 GR GT</h3>
+          <p>Forza Horizon 6's cover car is the 2025 GR GT Prototype &mdash; a race-derived road car that combines motorsport performance with road-going excellence. Experience the most modern iteration of Toyota Gazoo Racing's pursuit of Japanese engineering perfection.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon pink-bg">S</div>
+          <h3>The Soundscape of Japan</h3>
+          <p>Cars sound better than ever with remastered engine audio and detailed surface interaction, brought to life by new acoustic modelling technology. More music than any previous title, featuring exciting Japanese artists and the most diverse soundtrack yet.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon gold-bg">H</div>
+          <h3>Make the Whole World Yours</h3>
+          <p>Purchase gorgeous homes in Japan, each with customizable garages to showcase your car collection. Unlock the Estate, a mountain valley where you can build freely in the open world. Upgrade your favorite cars with body kits and new Forza Aero options.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon purple-bg">M</div>
+          <h3>Join the Community in Multiplayer</h3>
+          <p>Participate in Time Attack Circuits and Drag Meets or show off your customized cars at Car Meets. Earn co-op LINK skills with other players, compete in Spec Racing Championships, or enjoy modes like The Eliminator and Hide &amp; Seek.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon pink-bg">C</div>
+          <h3>Build Together, Anywhere in Japan</h3>
+          <p>Create with unprecedented freedom anywhere in Japan as you build custom events with friends in CoLab, the upgraded EventLab toolset &mdash; now featuring multiplayer support and the ability to build literally anywhere in the world.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card-icon gold-bg">E</div>
+          <h3>The Festival for Every Driver</h3>
+          <p>Hit the open road in the most approachable Horizon game yet. Customization options include Granular High Contrast Mode, Car Proximity Radar, American and British Sign Language, and AutoDrive, allowing everyone to experience the festival.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="section-inner">
+      <p class="section-label">FAQ</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-desc">
+        Everything you need to know about Forza Horizon 6, from platforms to early access.
+      </p>
+
+      <div class="faq-item">
+        <div class="faq-question">When does Forza Horizon 6 release?</div>
+        <div class="faq-answer">Forza Horizon 6 launches on May 19, 2026, for Xbox Series X|S and PC via the Microsoft Store and Steam. Early Access is available now to Premium Edition players. The game is coming to PS5 later in 2026.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">What platforms is Forza Horizon 6 available on?</div>
+        <div class="faq-answer">Forza Horizon 6 is available on Xbox Series X|S and PC (Microsoft Store and Steam). A PlayStation 5 release is planned for later in 2026. It is also available via Xbox Game Pass and Xbox Cloud Gaming.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Where is Forza Horizon 6 set?</div>
+        <div class="faq-answer">Forza Horizon 6 is set in Japan, featuring Tokyo City as the largest urban area in any Forza Horizon game to date. The map spans diverse biomes from city streets to mountain passes, rural landscapes, and coastal areas.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">How many cars are in Forza Horizon 6?</div>
+        <div class="faq-answer">Forza Horizon 6 features over 550 real-world cars, including fan-favorite JDM classics, Forza Edition cars with extreme modifications, and rare Aftermarket Cars. The cover car is the 2025 GR GT Prototype.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">Can I play Forza Horizon 6 solo or with friends?</div>
+        <div class="faq-answer">Yes! Forza Horizon 6 offers a full solo campaign and co-op play with friends. Multiplayer modes include Time Attack Circuits, Drag Meets, Car Meets, Spec Racing Championships, The Eliminator, Hide &amp; Seek, and the new CoLab EventLab toolset.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teams" style="background: var(--bg-secondary);">
+    <div class="section-inner">
+      <p class="section-label">The Teams Behind the Wheels</p>
+      <h2 class="section-title">Developed by the Best in Racing Games</h2>
+      <p class="section-desc">
+        Forza Horizon 6 is crafted by two legendary studios with decades of experience in creating world-class driving experiences.
+      </p>
+      <div class="team-grid">
+        <div class="team-card">
+          <h3>Playground Games</h3>
+          <p>
+            Established in 2010 by some of the most experienced and talented developers in the UK game industry with a mission to make genre-defining video games for a global audience, Playground Games, located in Leamington Spa, UK, are the creators and developers of the award-winning Forza Horizon games.
+          </p>
+          <a href="https://www.playground-games.com/" target="_blank" rel="noopener noreferrer" class="team-link">Visit Site &rarr;</a>
+        </div>
+        <div class="team-card">
+          <h3>Turn 10 Studios</h3>
+          <p>
+            Creators of the award-winning Forza, Turn 10 Studios, located in Redmond, Washington, brings players and automotive culture together. Thanks to your passion for cars, gaming, and community we create cutting-edge driving experiences to connect players and celebrate automotive culture.
+          </p>
+          <a href="https://turn10studios.com/" target="_blank" rel="noopener noreferrer" class="team-link">Visit Site &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">&copy; 2026 Forza Horizon 6 Community. All rights reserved.</div>
+      <ul class="footer-links">
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

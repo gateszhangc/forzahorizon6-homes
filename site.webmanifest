@@ -1,0 +1,26 @@
+{
+  "name": "Forza Horizon 6",
+  "short_name": "FH6",
+  "description": "Discover breathtaking Japan in over 550 real-world cars and become a racing Legend at the Horizon Festival.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#ff2d78",
+  "icons": [
+    {
+      "src": "/favicon-16.png",
+      "sizes": "16x16",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
